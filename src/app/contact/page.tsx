@@ -10,7 +10,7 @@ export default function Values() {
 					Contact
 				</h2>
 				<p className='text-stone-600 mt-5 text-center tracking-wider italic w-3/4 text-xl md:w-full lg:text-left'>
-					You can contact me on 
+					You can contact me on &nbsp; 
 					<a href="https://www.linkedin.com/in/ericjackson/" target="_blank"
 						   className='text-sky-700 italic font-semibold tracking-wider underline underline-offset-2 mt-3 hover:text-sky-800'>
 							LinkedIn</a> or at eric.jackson@deepweave.com.
