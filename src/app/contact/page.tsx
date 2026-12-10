@@ -2,21 +2,19 @@
 
 import React from "react";
 
-export default function Contact() {
+export default function Values() {
 	return (
-		<div className='bg-sky-bg flex justify-center items-center m-0 h-full pb-10'>
-			<div className='flex flex-col justify-center items-center mt-10 md:mt-20'>
-				<h2 className='text-stone-600 text-3xl font-semibold uppercase tracking-wider text-center md:ml-12 md:text-left md:w-full lg:text-4xl'>
+		<div className='container flex justify-center items-center h-full px-10 pb-10'>
+			<div className='flex flex-col justify-center items-center mt-10 md:mt-40'>
+				<h2 className='text-stone-600 text-3xl font-semibold uppercase tracking-wider text-center mt-3 md:w-full lg:text-left lg:text-4xl'>
 					Contact
 				</h2>
-				<iframe
-					src='https://docs.google.com/forms/d/e/1FAIpQLSekCfny7AnWZ3vqKRxyrjX-H3U2VBfytw559HrgRYQxSWE1Sg/viewform?embedded=true'
-					width='640'
-					height='950'
-					className='py-5'
-				>
-					Loading…
-				</iframe>
+				<p className='text-stone-600 mt-5 text-center tracking-wider italic w-3/4 text-xl md:w-full lg:text-left'>
+					You can contact me on 
+					<a href="https://www.linkedin.com/in/ericjackson/" target="_blank"
+						   className='text-sky-700 italic font-semibold tracking-wider underline underline-offset-2 mt-3 hover:text-sky-800'>
+							LinkedIn</a> or at eric.jackson@deepweave.com.
+				</p>
 			</div>
 		</div>
 	);
